@@ -56,6 +56,42 @@ let wordData = {
             "audio_us": "placeholder",
             "audio_uk": "placeholder"
         },
+        {
+            "id": 7,
+            "palavra": "CAMPING",
+            "definicao": "Activity of staying in tent",
+            "frase": "We go camping every summer.",
+            "usada": false,
+            "audio_us": "placeholder",
+            "audio_uk": "placeholder"
+        },
+        {
+            "id": 8,
+            "palavra": "MUSEUM",
+            "definicao": "Building displaying objects",
+            "frase": "We visited the history museum.",
+            "usada": false,
+            "audio_us": "placeholder",
+            "audio_uk": "placeholder"
+        },
+        {
+            "id": 9,
+            "palavra": "CAMPSITE",
+            "definicao": "Place for camping",
+            "frase": "We found a beautiful campsite by the lake.",
+            "usada": false,
+            "audio_us": "placeholder",
+            "audio_uk": "placeholder"
+        },
+        {
+            "id": 10,
+            "palavra": "FESTIVAL",
+            "definicao": "Celebration with entertainment",
+            "frase": "There's a music festival next month.",
+            "usada": false,
+            "audio_us": "placeholder",
+            "audio_uk": "placeholder"
+        },
         
         // ... restante das palavras A2
     ],
