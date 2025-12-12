@@ -1,0 +1,62 @@
+{
+  "A2": [
+    {
+      "id": 1,
+      "palavra": "TRAVEL",
+      "definicao": "To go on a journey, often to a distant place.",
+      "frase": "We will travel to London next summer.",
+      "audio_us": "travel_us.mp3",
+      "audio_uk": "travel_uk.mp3",
+      "usada": false
+    },
+    {
+      "id": 2,
+      "palavra": "FAMILY",
+      "definicao": "A group of people related by blood or marriage.",
+      "frase": "My family is planning a picnic this weekend.",
+      "audio_us": "family_us.mp3",
+      "audio_uk": "family_uk.mp3",
+      "usada": false
+    },
+    {
+      "id": 3,
+      "palavra": "MOUNTAIN",
+      "definicao": "A large natural elevation of the earth's surface.",
+      "frase": "They climbed the mountain on a cold day.",
+      "audio_us": "mountain_us.mp3",
+      "audio_uk": "mountain_uk.mp3",
+      "usada": false
+    }
+    // Adicione aqui o restante das suas palavras de nível A2
+  ],
+  "B1": [
+    {
+      "id": 101,
+      "palavra": "ACQUIRE",
+      "definicao": "To buy or obtain an asset or object for oneself.",
+      "frase": "The company decided to acquire a new property.",
+      "audio_us": "acquire_us.mp3",
+      "audio_uk": "acquire_uk.mp3",
+      "usada": false
+    },
+    {
+      "id": 102,
+      "palavra": "EFFICIENCY",
+      "definicao": "The state or quality of being efficient.",
+      "frase": "The new machine increased the factory's efficiency.",
+      "audio_us": "efficiency_us.mp3",
+      "audio_uk": "efficiency_uk.mp3",
+      "usada": false
+    },
+    {
+      "id": 103,
+      "palavra": "CRITICAL",
+      "definicao": "Expressing adverse or disapproving comments or judgments.",
+      "frase": "His opinion was critical of the new policy.",
+      "audio_us": "critical_us.mp3",
+      "audio_uk": "critical_uk.mp3",
+      "usada": false
+    }
+    // Adicione aqui o restante das suas palavras de nível B1
+  ]
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concurso de Soletração (Spelling Bee)</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>Spelling Bee: Concurso de Soletração</h1>
+        <p>Interface do Mediador</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="controls">
+            
+            <label for="category-select">Selecione o Nível:</label>
+            <select id="category-select">
+                <option value="A2">Elementary (A2)</option>
+                <option value="B1">Intermediate (B1)</option>
+            </select>
+            
+            <button id="sort-button">Sortear Próxima Palavra</button>
+            <button id="reset-button" class="secondary-btn">Reiniciar Lista de Palavras</button>
+            <button id="view-list-toggle-btn" class="secondary-btn">Ver Lista Completa</button>
+        </section>
+
+
+        <hr>
+
+        <section id="word-display" class="display-area">
+            <p id="current-word-category" class="category-tag"></p>
+            
+            <h2 id="current-word" class="word-text">Clique em 'Sortear' para começar!</h2>
+            
+            <button id="reveal-definition-btn" class="reveal-btn hidden">Revelar Definição</button>
+        </section>
+
+        <section id="definition-area" class="display-area secondary-info hidden">
+            <h3>Definição:</h3>
+            <p id="current-definition"></p>
+            
+            <button id="reveal-sentence-btn" class="reveal-btn">Revelar Frase Exemplo</button>
+        </section>
+
+        <section id="sentence-area" class="display-area secondary-info hidden">
+            <h3>Frase Exemplo:</h3>
+            <p id="current-sentence"></p>
+        </section>
+
+        <section id="word-list-area" class="display-area secondary-info hidden">
+            <h3>Banco de Palavras Completo</h3>
+            
+            <div id="list-container">
+                </div>
+            
+            <button id="hide-list-btn" class="secondary-btn" style="margin-top: 20px;">Esconder Lista</button>
+        </section>
+
+    </main>
+
+    <script src="javascript/script.js"></script> </body>
+</html>
